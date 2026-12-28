@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f4f8f7">
+<meta name="description" content="PityPal estimates five-star wish odds, plans pulls across banners and compares local Genshin Impact wish histories.">
+<meta name="referrer" content="no-referrer">
+<title>PityPal · Wish calculator</title>
+<link rel="icon" href="./logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="./style.css">
+<link rel="preload" href="./horizon.webp" as="image">
+<script type="module" src="./app.js"></script>
+</head>
+<body>
+<header class="top">
+  <div class="wrap bar">
+    <button class="brand plain" data-go="calculator"><img alt="" width="39" height="39" src="./logo.svg">PityPal</button>
+    <nav id="nav" aria-label="Main"></nav>
+    <div class="actions">
+      <button id="rules" class="plain" aria-label="Rates and sources"></button>
+      <button id="share" class="primary"></button>
+    </div>
+  </div>
+</header>
+<main class="wrap" id="main">
+  <noscript>Enable JavaScript to run PityPal locally in your browser.</noscript>
+</main>
+<footer class="wrap">
+  <span>Independent Genshin Impact tool. Unaffiliated with HoYoverse.</span>
+  <button class="plain" id="version"></button>
+</footer>
+<dialog id="modal" aria-labelledby="dialog-title"></dialog>
+<div role="status" id="toast" hidden></div>
+</body>
+</html>

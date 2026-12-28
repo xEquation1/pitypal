@@ -4,7 +4,7 @@ import {readFile} from 'node:fs/promises'
 import {extname} from 'node:path'
 
 const types = {'.html':'text/html','.js':'text/javascript','.css':'text/css',
-  '.svg':'image/svg+xml','.webp':'image/webp','.csv':'text/csv'}
+  '.svg':'image/svg+xml','.webp':'image/webp','.csv':'text/csv','.ttf':'font/ttf','.txt':'text/plain'}
 const port = Number(process.env.PORT || 4173)
 createServer(async (req,res)=>{
   const url = new URL(req.url,'http://localhost')
